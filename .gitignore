@@ -1,0 +1,18 @@
+# Node.js / Backend
+node_modules/
+.env
+logs/
+*.log
+
+# Flutter / Dart
+.dart_tool/
+.idea/
+.vscode/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# OS Files
+.DS_Store
+Thumbs.db
